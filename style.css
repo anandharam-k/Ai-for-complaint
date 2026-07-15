@@ -1,0 +1,343 @@
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+/* Large Laptop */
+@media (max-width:1200px){
+
+.container{
+    max-width:95%;
+}
+
+.hero h1{
+    font-size:3rem;
+}
+
+}
+
+/* Laptop */
+@media (max-width:992px){
+
+.navbar{
+    padding:12px 0;
+}
+
+.navbar-nav{
+    text-align:center;
+}
+
+.hero{
+    min-height:auto;
+    padding:120px 0 80px;
+    text-align:center;
+}
+
+.hero .row{
+    flex-direction:column-reverse;
+}
+
+.hero-image{
+    width:85%;
+    margin-bottom:40px;
+}
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.feature-card{
+    margin-bottom:25px;
+}
+
+.stats .col-md-3{
+    margin-bottom:25px;
+}
+
+.table-responsive{
+    overflow-x:auto;
+}
+
+}
+
+/* Tablet */
+@media (max-width:768px){
+
+.hero{
+    padding-top:110px;
+}
+
+.hero h1{
+    font-size:2rem;
+}
+
+.hero p{
+    font-size:15px;
+}
+
+.hero-image{
+    width:100%;
+}
+
+.btn{
+    width:100%;
+    margin-bottom:10px;
+}
+
+.card{
+    margin-bottom:20px;
+}
+
+.feature-card{
+    padding:25px;
+}
+
+.feature-card i{
+    font-size:45px;
+}
+
+.login-card,
+.card{
+    border-radius:15px;
+}
+
+.dashboard-page .card{
+    margin-bottom:20px;
+}
+
+.table{
+    font-size:14px;
+}
+
+footer{
+    text-align:center;
+}
+
+}
+
+/* Mobile */
+@media (max-width:576px){
+
+body{
+    overflow-x:hidden;
+}
+
+.navbar-brand{
+    font-size:18px;
+}
+
+.hero{
+    padding:100px 15px 60px;
+}
+
+.hero h1{
+    font-size:32px;
+}
+
+.hero p{
+    font-size:14px;
+}
+
+.hero .btn{
+    width:100%;
+}
+
+.card-body{
+    padding:20px !important;
+}
+
+.form-control,
+.form-select{
+    font-size:14px;
+    padding:10px;
+}
+
+.input-group-text{
+    font-size:14px;
+}
+
+.feature-card{
+    padding:20px;
+}
+
+.feature-card h4{
+    font-size:18px;
+}
+
+.feature-card p{
+    font-size:14px;
+}
+
+.stats h2{
+    font-size:28px;
+}
+
+.stats p{
+    font-size:14px;
+}
+
+.table{
+    font-size:12px;
+}
+
+.table th,
+.table td{
+    white-space:nowrap;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+footer{
+    padding:20px 10px;
+    font-size:14px;
+}
+
+}
+
+/* Small Mobile */
+@media (max-width:400px){
+
+.hero h1{
+    font-size:26px;
+}
+
+.hero p{
+    font-size:13px;
+}
+
+.btn{
+    font-size:14px;
+}
+
+.card-body{
+    padding:15px !important;
+}
+
+.table{
+    font-size:11px;
+}
+
+}
+#chatButton{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+width:70px;
+
+height:70px;
+
+background:#d50000;
+
+color:white;
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:28px;
+
+cursor:pointer;
+
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+z-index:9999;
+
+}
+
+#chatBox{
+
+position:fixed;
+
+right:25px;
+
+bottom:110px;
+
+width:370px;
+
+height:520px;
+
+background:white;
+
+border-radius:20px;
+
+display:none;
+
+overflow:hidden;
+
+box-shadow:0 10px 40px rgba(0,0,0,.3);
+
+z-index:9999;
+
+}
+
+.chat-header{
+
+background:#d50000;
+
+color:white;
+
+padding:15px;
+
+font-size:20px;
+
+display:flex;
+
+justify-content:space-between;
+
+}
+
+#chatMessages{
+
+height:390px;
+
+overflow:auto;
+
+padding:15px;
+
+background:#fafafa;
+
+}
+
+.chat-input{
+
+display:flex;
+
+padding:10px;
+
+}
+
+.chat-input input{
+
+flex:1;
+
+padding:12px;
+
+border:1px solid #ddd;
+
+}
+
+.chat-input button{
+
+background:#ffcc00;
+
+border:none;
+
+padding:12px 18px;
+
+font-weight:bold;
+
+}
